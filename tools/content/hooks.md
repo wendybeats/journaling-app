@@ -227,6 +227,12 @@ convert to comments better than statements.
   unposted (fallback offer stands); pinned post caption still says "in
   review" — needs the live link + founding update; launch Reel pending
   the price flip to Get.
+- 2026-12-04 (DECISION): kit routine STOPPED at Wendell's request
+  ("Let's stop building these"). The Mon/Wed/Fri trigger is disabled,
+  not deleted; the Dec 4 Friday cut was the last kit delivered. The
+  renderer, both benches (quotes 5, questions 8) and the Live log stay
+  as they are for manual or future use. Founder/face content remains
+  the growth bet.
 - 2026-12-04: ninth Eden mining pass — the QUESTION bench this time
   (two queries, quarter window, standout index: "journal prompt /
   ask yourself" @ micro 3x+, 25 posts; "questions to ask yourself" @
