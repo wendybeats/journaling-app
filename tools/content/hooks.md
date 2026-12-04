@@ -227,6 +227,24 @@ convert to comments better than statements.
   unposted (fallback offer stands); pinned post caption still says "in
   review" — needs the live link + founding update; launch Reel pending
   the price flip to Get.
+- 2026-12-04: ninth Eden mining pass — the QUESTION bench this time
+  (two queries, quarter window, standout index: "journal prompt /
+  ask yourself" @ micro 3x+, 25 posts; "questions to ask yourself" @
+  mid 2x+, 25 posts). Prompt content keeps winning in-niche:
+  journal_with_jared "what does my current use of time reveal about
+  what I truly value" 653k views / 21.8x on 40k; natalieraeortiz "if
+  everything you've been asking for showed up tomorrow, could you hold
+  it" 111k / 21.9x on 44k; evolving "the questions you avoid may be the
+  ones you need most" 401x; kandyisley "stop chasing approval from
+  people committed to misunderstanding you" 25.5x; jared gratitude
+  prompt 289k / 9.6x. Five rephrased questions lifted (unattributed;
+  sources are captions). Question bench 3 → 8. FORMAT SIGNAL: the two
+  biggest prompt accounts run SERIES — paytonlauren1 "a new prompt
+  every day for one week" 483k / 113x on 13k followers; jared's weekly
+  THEME with a daily prompt (purpose, gratitude). A single prompt
+  travels; a named week of prompts travels further and gives people a
+  reason to come back. Proposal for January: frame the Friday cut as
+  "Week N" and pin a theme word — zero renderer work, caption-only.
 - 2026-11-23: eighth Eden mining pass — two queries, quarter window,
   standout index (overthinking/nervous-system @ mid tier 2x+, 25 posts;
   people-pleasing/rumination @ micro tier 3x+, 25 posts). The family
@@ -537,3 +555,4 @@ convert to comments better than statements.
 | 2026-11-27 | IG Reel (manual, his ~21:00 = US Fri morning) | QUESTION-CUT "whose voice is in my head when I say I *should*?" light | 3/wk cadence, Friday question (Oct 9 restock, original — people-pleasing / rumination family); frame-scanned trim — frame one clean first try (single W); questions 4 left — AT the floor, restock due Dec 4; quotes 7 | caption "Asked myself on Friday, Nov 27th at 7:21am", catalog audio, manual post |
 | 2026-11-30 | IG Reel (manual, his ~21:00 = US Mon morning) | quote-motion "Disappointing them felt worse than disappointing *myself*." light | 3/wk cadence, Monday light: people-pleasing family (Nov 23 restock, rephrased from the panic.relief 365x post, unattributed); frame-scanned trim — frame one clean first try (single D); quotes 6 left; questions 4 (at the floor — restock due Dec 4) | caption "Thought of Monday, Nov 30th at 6:57am", catalog audio, manual post |
 | 2026-12-02 | IG Reel (manual, his AM = US Tue evening) | quote-motion "Your body has been drawing the boundaries you *couldn't*." dark | 3/wk cadence, Wednesday dark: nervous-system family (Nov 23 restock, rephrased from the rachel_fearnley 14.8x post, unattributed); frame-scanned trim — frame one clean first try (single Y); quotes 5 left; questions 4 (at the floor — restock due Dec 4) | caption "Thought of Tuesday, Dec 1st at 9:35pm", catalog audio, manual post |
+| 2026-12-04 | IG Reel (manual, his ~21:00 = US Fri morning) | QUESTION-CUT "which version of the story do I tell *myself*?" light | 3/wk cadence, Friday question (Oct 9 restock, original — rumination family); frame-scanned trim — frame one clean first try (single W); question bench was 3 → RESTOCK +5 from the Dec 4 pass, 8; quotes 5 | caption "Asked myself on Friday, Dec 4th at 7:24am", catalog audio, manual post |
